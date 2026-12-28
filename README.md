@@ -4,6 +4,8 @@ If you enjoyed this project, you can buy me dinner. It would mean a lot to me!
 
 **[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [💛 Donate with crypto](https://github.com/DiMiTriFrog/ironsource_ads/blob/main/.github/DONATE.md#crypto)
 
+<br>
+
 ✨ **Únete a nuestra comunidad:**
 
 - **Canal de Telegram:** [@notradesnogains](https://t.me/notradesnogains)
