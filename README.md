@@ -1,3 +1,5 @@
+Found this useful? **[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [Donate with crypto](https://github.com/DiMiTriFrog/ironsource_ads/blob/main/.github/DONATE.md#crypto)
+
 ✨ **Únete a nuestra comunidad:**
 
 - **Canal de Telegram:** [@notradesnogains](https://t.me/notradesnogains)
